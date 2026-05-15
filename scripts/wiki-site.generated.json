@@ -1,0 +1,9 @@
+{
+  "title": "Nexus",
+  "tagline": "Wiki → Nexus 文档（演示）",
+  "copyrightOwner": "Nexus",
+  "navbarManualLabel": "用户手册",
+  "docsRouteBasePath": "/",
+  "entryDocId": "user-manual/overview",
+  "footerUserManualPath": "/user-manual/overview"
+}
