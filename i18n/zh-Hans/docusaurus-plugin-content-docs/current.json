@@ -3,12 +3,20 @@
     "message": "Next",
     "description": "The label for version current"
   },
-  "sidebar.wikiSidebar.category.用户手册": {
-    "message": "用户手册",
-    "description": "The label for category '用户手册' in sidebar 'wikiSidebar'"
-  },
   "sidebar.wikiSidebar.category.快速入门": {
     "message": "快速入门",
     "description": "The label for category '快速入门' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.referenceCliSidebar.category.CLI(cli)": {
+    "message": "CLI(cli)",
+    "description": "Sidebar referenceCliSidebar"
+  },
+  "sidebar.referenceCliSidebar.category.build(build)": {
+    "message": "build(build)",
+    "description": "Sidebar referenceCliSidebar build"
+  },
+  "sidebar.referenceManifestSidebar.category.Mainfest(mainfest)": {
+    "message": "Mainfest(mainfest)",
+    "description": "Sidebar referenceManifestSidebar"
   }
 }

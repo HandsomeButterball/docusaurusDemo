@@ -3,10 +3,6 @@
     "message": "Next",
     "description": "The label for version current"
   },
-  "sidebar.wikiSidebar.category.用户手册": {
-    "message": "User Manual",
-    "description": "The label for category '用户手册' in sidebar 'wikiSidebar'"
-  },
   "sidebar.wikiSidebar.category.快速入门": {
     "message": "Getting Started",
     "description": "The label for category '快速入门' in sidebar 'wikiSidebar'"
@@ -14,5 +10,29 @@
   "sidebar.wikiSidebar.category.Getting Started": {
     "message": "Getting Started",
     "description": "The label for category 'Getting Started' in sidebar 'wikiSidebar'"
+  },
+  "sidebar.referenceCliSidebar.category.CLI(cli)": {
+    "message": "CLI",
+    "description": "Sidebar referenceCliSidebar"
+  },
+  "sidebar.referenceCliSidebar.category.CLI": {
+    "message": "CLI",
+    "description": "Sidebar referenceCliSidebar en"
+  },
+  "sidebar.referenceCliSidebar.category.build(build)": {
+    "message": "build",
+    "description": "Sidebar referenceCliSidebar build"
+  },
+  "sidebar.referenceCliSidebar.category.build": {
+    "message": "build",
+    "description": "Sidebar referenceCliSidebar build en"
+  },
+  "sidebar.referenceManifestSidebar.category.Mainfest(mainfest)": {
+    "message": "Manifest",
+    "description": "Sidebar referenceManifestSidebar"
+  },
+  "sidebar.referenceManifestSidebar.category.Manifest": {
+    "message": "Manifest",
+    "description": "Sidebar referenceManifestSidebar en"
   }
 }

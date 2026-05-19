@@ -1,9 +1,54 @@
 {
   "title": "Nexus",
-  "tagline": "Wiki → Nexus 文档（演示）",
+  "tagline": "Documentation",
   "copyrightOwner": "Nexus",
   "navbarManualLabel": "用户手册",
   "docsRouteBasePath": "/",
   "entryDocId": "user-manual/overview",
-  "footerUserManualPath": "/user-manual/overview"
+  "footerUserManualPath": "/user-manual/overview",
+  "navbarItems": [
+    {
+      "type": "doc",
+      "docId": "user-manual/overview",
+      "sidebarId": "wikiSidebar",
+      "label": "用户手册"
+    },
+    {
+      "type": "dropdown",
+      "label": "参考(reference)",
+      "items": [
+        {
+          "type": "doc",
+          "docId": "reference/cli/index",
+          "sidebarId": "referenceCliSidebar",
+          "label": "CLI(cli)"
+        },
+        {
+          "type": "doc",
+          "docId": "reference/manifest/index",
+          "sidebarId": "referenceManifestSidebar",
+          "label": "Mainfest(mainfest)"
+        }
+      ]
+    }
+  ],
+  "sidebars": {
+    "referenceCliSidebar": "reference/cli",
+    "referenceManifestSidebar": "reference/manifest",
+    "wikiSidebar": [
+      "user-manual/overview",
+      {
+        "type": "category",
+        "label": "快速入门",
+        "collapsed": false,
+        "items": [
+          "user-manual/getting-started/guide"
+        ],
+        "link": {
+          "type": "doc",
+          "id": "user-manual/getting-started/index"
+        }
+      }
+    ]
+  }
 }

@@ -8,7 +8,7 @@
     "start": "docusaurus start",
     "start:zh": "npm run sync:wiki && docusaurus start --locale zh-Hans",
     "start:en": "npm run sync:wiki && docusaurus start --locale en",
-    "sync:wiki": "node scripts/sync-wiki.mjs",
+    "sync:wiki": "node scripts/sync-wiki.mjs --clean",
     "prebuild": "npm run sync:wiki",
     "build": "docusaurus build",
     "swizzle": "docusaurus swizzle",

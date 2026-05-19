@@ -2,6 +2,7 @@
 title: "快速入门"
 description: "从 Wiki 空间同步的快速入门文档（mock）。"
 sidebar_position: 65535
+displayed_sidebar: wikiSidebar
 ---
 
 #### 概览

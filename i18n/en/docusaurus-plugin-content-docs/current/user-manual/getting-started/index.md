@@ -2,6 +2,7 @@
 title: "Getting Started"
 description: "Getting started (English mock)."
 sidebar_position: 65535
+displayed_sidebar: wikiSidebar
 ---
 
 #### Overview

@@ -14,5 +14,17 @@
   "item.label.GitHub": {
     "message": "GitHub",
     "description": "Navbar item with label GitHub"
+  },
+  "item.label.参考(reference)": {
+    "message": "Reference",
+    "description": "Navbar dropdown 参考(reference)"
+  },
+  "item.label.CLI(cli)": {
+    "message": "CLI",
+    "description": "Navbar item CLI(cli)"
+  },
+  "item.label.Mainfest(mainfest)": {
+    "message": "Mainfest(mainfest)",
+    "description": "Navbar item Mainfest(mainfest)"
   }
 }

@@ -2,6 +2,7 @@
 title: "开始使用Nexus"
 description: "在快速入门下的子页面（mock）。"
 sidebar_position: 65536
+displayed_sidebar: wikiSidebar
 ---
 
 欢迎使用   **PingCode Nexus**   云应用开发平台，本指南将带你从零开始配置 Nexus 环境，并亲手创建一个   **Hello World**   应用。

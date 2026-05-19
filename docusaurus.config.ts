@@ -1,7 +1,61 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import type {NavbarItemConfig} from '@docusaurus/theme-common';
 import wikiSite from './scripts/wiki-site.generated.json';
+
+type WikiNavbarItem =
+  | {
+      type: 'doc';
+      docId: string;
+      sidebarId: string;
+      label: string;
+    }
+  | {
+      type: 'dropdown';
+      label: string;
+      items: Array<{
+        type: 'doc';
+        docId: string;
+        sidebarId: string;
+        label: string;
+      }>;
+    };
+
+function navbarItemsFromWiki(): NavbarItemConfig[] {
+  const raw = (wikiSite as {navbarItems?: WikiNavbarItem[]}).navbarItems ?? [];
+  const items: NavbarItemConfig[] = raw.map((item) => {
+    if (item.type === 'dropdown') {
+      return {
+        type: 'dropdown',
+        label: item.label,
+        position: 'left',
+        items: item.items.map((sub) => ({
+          type: 'doc',
+          docId: sub.docId,
+          sidebarId: sub.sidebarId,
+          label: sub.label,
+        })),
+      };
+    }
+    return {
+      type: 'doc',
+      docId: item.docId,
+      sidebarId: item.sidebarId,
+      position: 'left',
+      label: item.label,
+    };
+  });
+  items.push(
+    {type: 'localeDropdown', position: 'right'},
+    {
+      href: 'https://github.com/facebook/docusaurus',
+      label: 'GitHub',
+      position: 'right',
+    },
+  );
+  return items;
+}
 
 const config: Config = {
   title: wikiSite.title,
@@ -78,24 +132,7 @@ const config: Config = {
         alt: wikiSite.title,
         src: 'img/logo.svg',
       },
-      items: [
-        {
-          type: 'doc',
-          docId: wikiSite.entryDocId,
-          sidebarId: 'wikiSidebar',
-          position: 'left',
-          label: wikiSite.navbarManualLabel,
-        },
-        {
-          type: 'localeDropdown',
-          position: 'right',
-        },
-        {
-          href: 'https://github.com/facebook/docusaurus',
-          label: 'GitHub',
-          position: 'right',
-        },
-      ],
+      items: navbarItemsFromWiki(),
     },
     footer: {
       style: 'dark',
